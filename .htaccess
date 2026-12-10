@@ -1,0 +1,20 @@
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Legacy .html -> .php redirects
+    RewriteRule ^index-2\.html$ index.php [R=301,L]
+    RewriteRule ^index\.html$ index.php [R=301,L]
+    RewriteRule ^about[\s%20]+college\.html$ about-college.php [R=301,L]
+    RewriteRule ^about-college\.html$ about-college.php [R=301,L]
+    RewriteRule ^principal\.html$ principal.php [R=301,L]
+    RewriteRule ^disclosure\.html$ disclosure.php [R=301,L]
+    RewriteRule ^faculty\.html$ faculty.php [R=301,L]
+    RewriteRule ^laboratories\.html$ laboratories.php [R=301,L]
+    RewriteRule ^results\.html$ results.php [R=301,L]
+    RewriteRule ^studentslist\.html$ studentslist.php [R=301,L]
+    RewriteRule ^download\.html$ download.php [R=301,L]
+    RewriteRule ^gallery\.html$ gallery.php [R=301,L]
+    RewriteRule ^contact\.html$ contact.php [R=301,L]
+</IfModule>
